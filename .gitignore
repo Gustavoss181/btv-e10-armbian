@@ -4,3 +4,4 @@
 *.bin
 dtb/*.dtb*
 AGENTS.md
+.env
